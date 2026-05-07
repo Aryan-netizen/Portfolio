@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { Code2, Globe, Send, Mail, Camera, ArrowUpRight, Phone } from "lucide-react";
+import { Code2, Globe, Mail, Camera, ArrowUpRight, Phone } from "lucide-react";
 
 export default function Footer() {
   const scrollToTop = () => {

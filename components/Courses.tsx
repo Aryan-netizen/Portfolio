@@ -2,7 +2,7 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { ExternalLink, Cpu, Layout, Code2, Monitor, Globe } from "lucide-react";
+import { ExternalLink, Layout, Code2, Monitor, Globe } from "lucide-react";
 
 const projects = [
   {

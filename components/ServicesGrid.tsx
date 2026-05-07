@@ -5,7 +5,6 @@ import { motion } from "framer-motion";
 import { 
   Monitor, 
   Server, 
-  Cpu, 
   Layers, 
   Workflow, 
   LayoutGrid 
