@@ -9,11 +9,12 @@ interface StatProps {
   label: string;
 }
 
+
 function StatItem({ value, suffix, label }: StatProps) {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true });
   const spring = useSpring(0, { stiffness: 50, damping: 20 });
-  const displayValue = useTransform(spring, (current) => {
+  const displayValue:any = useTransform(spring, (current) => {
     // For CGPA, we want one decimal place if it's 9.3
     if (label === "Current CGPA") {
       return (current).toFixed(1);
